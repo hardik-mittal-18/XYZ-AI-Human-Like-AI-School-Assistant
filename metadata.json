@@ -1,0 +1,6 @@
+{
+  "name": "XYZ AI",
+  "description": "Human-Like AI School Assistant with Role-Based Access Control, Voice Interaction, Multilingual Support, and Automated School Management Tools.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
